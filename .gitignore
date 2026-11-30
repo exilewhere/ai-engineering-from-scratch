@@ -156,3 +156,9 @@ projects/*/solution/demo-output/
 
 site/landscape-data.js
 site/landscape-logos-*.bin
+
+# 本地学习记录与工具
+DSH-PROGRESS.json
+.venv/
+__pycache__/
+*.pyc
